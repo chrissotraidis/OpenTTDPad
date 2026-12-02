@@ -1,38 +1,23 @@
-<p align="center">
-  <img src="os/ios/AppIcon.png" alt="OpenTTDPad app icon: the OpenTTD logo" width="148">
-</p>
-
-<h1 align="center">OpenTTDPad</h1>
+# OpenTTDPad
 
 <p align="center">
-  <strong>OpenTTD, native on iPad.</strong><br>
-  Railways, roads, ships and planes, built with your fingers. Touch-first construction, a precision loupe,
-  Apple Pencil, trackpad and keyboard, desktop-compatible saves, and free graphics, sound and music.
+  <img src="os/ios/AppIcon.png" width="128" height="128" alt="OpenTTDPad app icon: the OpenTTD logo">
 </p>
 
 <p align="center">
-  <a href="https://github.com/chrissotraidis/OpenTTDPad/releases/tag/v0.2.1"><img alt="Release 0.2.1 preview" src="https://img.shields.io/badge/release-0.2.1%20preview-FF9F0A"></a>
-  <img alt="iPadOS 17 or later" src="https://img.shields.io/badge/iPadOS-17%2B-0A84FF?logo=apple">
-  <img alt="OpenTTD 15.3" src="https://img.shields.io/badge/OpenTTD-15.3-F28C28">
+  <img alt="iPadOS 17+" src="https://img.shields.io/badge/iPadOS-17%2B-0A84FF?logo=apple">
   <img alt="Native ARM64" src="https://img.shields.io/badge/runtime-native%20ARM64-30D158">
-  <img alt="iPadOS 27 checked on a physical iPad" src="https://img.shields.io/badge/iPadOS%2027-physical%20iPad%20checked-30D158">
+  <img alt="Source port of OpenTTD 15.3" src="https://img.shields.io/badge/game%20code-OpenTTD%2015.3%20source%20port-FF9F0A">
+  <img alt="Preview" src="https://img.shields.io/badge/status-preview-FFD60A">
   <img alt="Original TTD data not required" src="https://img.shields.io/badge/original%20TTD%20data-not%20required-8E8E93">
-  <a href="LICENSE"><img alt="License: GPLv2" src="https://img.shields.io/badge/license-GPLv2-8E8E93"></a>
-  <a href="https://github.com/chrissotraidis/padmint"><img alt="Build with PadMint" src="https://img.shields.io/badge/PadMint-build%20your%20own-3EB489"></a>
+  <a href="https://github.com/chrissotraidis/padmint"><img alt="Build OpenTTDPad with PadMint" src="https://img.shields.io/badge/PadMint-build%20your%20own-3EB489"></a>
   <a href="https://discord.gg/xwHfUD2bxW"><img alt="Join the community on Discord" src="https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?logo=discord&amp;logoColor=white"></a>
 </p>
 
-<p align="center">
-  <a href="#get-openttdpad"><strong>Get OpenTTDPad</strong></a> ·
-  <a href="#controls">Controls</a> ·
-  <a href="#a-look-around">Screenshots</a> ·
-  <a href="#status">Status</a> ·
-  <a href="#frequently-asked-questions">FAQ</a>
-</p>
-
-<p align="center">
-  <img src="docs/readme/hero-railway-town.jpg" alt="A busy OpenTTD rail network with a station, canals and trains, running full screen on iPad" width="920">
-</p>
+**OpenTTD on iPad, built for touch.**
+Railways, roads, ships and planes, built with your fingers. OpenTTDPad brings
+touch-first construction, a precision loupe, Apple Pencil, trackpad and keyboard
+support, desktop-compatible saves, and free graphics, sound and music.
 
 OpenTTDPad is an unofficial iPadOS port of [OpenTTD](https://www.openttd.org/),
 the open-source transport simulation based on Transport Tycoon Deluxe. The
@@ -40,141 +25,66 @@ OpenTTD 15.3 simulation, economy, pathfinding and save format are untouched.
 OpenTTDPad adds what an iPad needs: a gesture system that turns fingers into
 OpenTTD actions, controls that stay out of the way, Files integration, native
 MIDI music, international text, verified HTTPS for Online Content, and
-reproducible builds.
+reproducible builds. Every game mode, the scenario editor, AI opponents,
+multiplayer and Online Content are there, with the free OpenGFX, OpenSFX and
+OpenMSX sets built in. See [screenshots](docs/SCREENSHOTS.md).
 
 > [!NOTE]
-> **OpenTTDPad 0.2.0 is out.** [Download it](https://github.com/chrissotraidis/OpenTTDPad/releases/latest),
-> build your own copy with [PadMint](https://github.com/chrissotraidis/padmint),
-> or build from source. It's a preview: it plays on a physical iPad Pro with
-> iPadOS 27, and Pencil, trackpad, keyboard and external displays still need
-> testing on real hardware. [Tell us how it goes.](https://github.com/chrissotraidis/OpenTTDPad/issues/new/choose)
-
-## Highlights
-
-<table>
-  <tr>
-    <td width="50%"><img src="docs/readme/touch-construction.jpg" alt="Railway Construction toolbar open with the compact Cancel button in the corner"></td>
-    <td width="50%"><img src="docs/readme/title-menu.jpg" alt="The OpenTTD title screen and main menu on iPad"></td>
-  </tr>
-  <tr>
-    <td valign="top"><strong>Build with your fingers.</strong> Pick a tool and drag to lay track, road or canal. A second finger or the Cancel button stops the tool without a stray placement.</td>
-    <td valign="top"><strong>All of OpenTTD.</strong> Every game mode, the scenario editor, AI opponents, multiplayer and Online Content, with the free OpenGFX, OpenSFX and OpenMSX sets built in.</td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="docs/readme/options-menu.jpg" alt="The OpenTTDPad options menu opening below the toolbar's Help button"></td>
-    <td width="50%"><img src="docs/readme/about-page.jpg" alt="The About OpenTTDPad page with version, links and credits"></td>
-  </tr>
-  <tr>
-    <td valign="top"><strong>Out of the way.</strong> The ⋯ button sits under the toolbar's Help button for saves, Files, touch settings and About. It steps aside when a game window docks in that corner.</td>
-    <td valign="top"><strong>Yours to keep.</strong> Saves are ordinary OpenTTD 15.3 files. Export them all as a ZIP or import saves and content from Files.</td>
-  </tr>
-</table>
+> **OpenTTDPad is a preview.** It plays on a physical iPad Pro with iPadOS 27.
+> Pencil, trackpad and keyboard still need testing on real hardware.
+> [Tell us how it goes.](https://github.com/chrissotraidis/OpenTTDPad/issues/new/choose)
 
 ## Get OpenTTDPad
 
 You need an iPad on iPadOS 17 or later, and about 65 MB of free space. Nothing
-else: the free OpenGFX graphics, OpenSFX sounds and OpenMSX music are built in,
-and no original Transport Tycoon Deluxe data is downloaded or bundled.
+else is needed. The free OpenGFX graphics, OpenSFX sounds and OpenMSX music are
+built in, and no original Transport Tycoon Deluxe data is downloaded or bundled.
 
-<details open>
-<summary><strong>Download the app</strong> (easiest)</summary>
+**Download the app (easiest)**
 
 1. Download `OpenTTDPad-unsigned.ipa` from the
-   [latest release](https://github.com/chrissotraidis/OpenTTDPad/releases/latest).
+   [latest release](https://github.com/chrissotraidis/OpenTTDPad/releases/latest) (0.2.1).
 2. Install it with a sideloading tool that signs it with your own Apple ID, such
    as [Sideloadly](https://sideloadly.io/) (Mac or Windows) or
    [AltStore](https://altstore.io/). Developers can sign it with Xcode or `devicectl`.
 3. Open OpenTTDPad and tap **New Game**.
 
-With a free Apple ID, iPadOS stops opening sideloaded apps after seven days.
-Refresh or reinstall over the existing app; your saves stay.
-
-</details>
-
-<details>
-<summary><strong>Build your own copy with PadMint</strong> (Apple Silicon Mac)</summary>
+**Build your own copy with PadMint (Apple Silicon Mac)**
 
 With Xcode 26 or newer and its iOS platform installed, open
 [PadMint](https://github.com/chrissotraidis/padmint) and choose **OpenTTDPad**.
 There is no game file to pick. PadMint builds the latest release in about
 10 minutes with about 4 GB of free space, and checks the result.
 
-</details>
+**Build from source** on an Apple Silicon Mac with Xcode, CMake, Ninja, Git, curl
+and unzip, and about 10 GB of free space. See [building OpenTTDPad](docs/BUILDING.md).
 
-<details>
-<summary><strong>Build from source</strong></summary>
+**Updating:** install the new version over the existing app with the same Apple ID,
+and your saves stay. Deleting OpenTTDPad first also deletes its saves, settings
+and downloaded content. With a free Apple ID, iPadOS stops opening sideloaded
+apps after seven days. Refresh or reinstall over the existing app.
 
-You need an Apple Silicon Mac with Xcode, CMake, Ninja, Git, curl and unzip,
-and about 10 GB of free space.
+## Current status
 
-```sh
-git clone https://github.com/chrissotraidis/OpenTTDPad.git
-cd OpenTTDPad
-./scripts/bootstrap-reference.sh   # pinned sources and free content
-./scripts/build-device.sh
-./scripts/package-ipa.sh           # build/artifacts/OpenTTDPad-unsigned.ipa
-```
+**OpenTTDPad 0.2.1** is the current release, still a preview. When iPadOS shows
+OpenTTDPad on a TV or monitor as an extended display, the game now comes up the
+right way up and fills the screen. 0.2.0, the first public preview, made it run on
+iPadOS 27, placed taps exactly where your finger lands, fixed a pinch-zoom crash,
+tidied the controls and added an About page with links, credits and every license.
 
-Sign and install the IPA as above. For the iPad Simulator, run
-`./scripts/bootstrap-ios.sh` and then `./scripts/run-simulator.sh booted`.
-
-</details>
-
-**Updating:** install the new version over the existing app. Deleting
-OpenTTDPad first also deletes its saves, settings and downloaded content.
-
-## Controls
-
-| Gesture | Result |
+| Area | State |
 |---|---|
-| Tap | Select, activate or place |
-| Pinch | Zoom around the point between your fingers |
-| Two-finger drag | Move the map, from anywhere |
-| Drag with a construction tool | Build continuously |
-| Drag a window | Move the window |
-| Double-tap | Double-click |
-| Two-finger tap | Secondary action (right-click) |
-| Touch and hold | Precision loupe: move to aim, lift to tap |
-| Second finger while building, or **Cancel** | Stop the tool without a stray placement |
+| Physical iPad | iPad Pro 12.9" (6th gen), iPadOS 27.2.1: games load and play by touch, music and saves work |
+| External display | 0.2.1 on the same iPad Pro connected to a 1280×720 TV, November 2026: installed in place with saves kept, opened from PadMint and played |
+| Simulator | iOS 27 iPad Pro, iPad and iPad mini: touch, construction, settings, export and lifecycle tests pass |
+| Engine | OpenTTD 15.3, gameplay and saves unchanged |
+| Content | OpenGFX 8.0, OpenSFX 1.0.3, OpenMSX 0.4.2, TimGM6mb MIDI |
+| Not yet checked on hardware | Pencil, trackpad, keyboard, Stage Manager, Bluetooth audio, multiplayer, long sessions |
 
-The **⋯** button under the toolbar's Help button opens saves and Files, Touch
-Controls (sensitivity, enlarged targets, left- or right-handed layout, haptics)
-and About. Small OpenTTD buttons get touch targets of at least 44 points without
-changing their look. Mouse, trackpad, scroll wheel and keyboard work as they do
-in desktop OpenTTD.
-
-## What's new in 0.2.0
-
-- **Runs on iPadOS 27,** where earlier test builds opened to a black screen, and
-  the game window follows its scene through rotation and external displays.
-- **Taps land where your finger lands,** including window close boxes and other
-  small buttons, and the precision loupe shows exactly the spot it will tap.
-- **Fixed a pinch-zoom crash.**
-- **Tidier controls,** the OpenTTD logo as the app icon, and an About page with
-  links, credits and every license.
-
-Full details are in the [release notes](docs/releases/v0.2.0.md).
-
-## A look around
-
-<table>
-  <tr>
-    <td width="50%"><img src="docs/readme/close-up.jpg" alt="A close-up of a station and trains at the closest zoom level"></td>
-    <td width="50%"><img src="docs/readme/online-content.png" alt="OpenTTD Online Content catalog running in OpenTTDPad"></td>
-  </tr>
-  <tr>
-    <td align="center"><strong>Pinch to zoom</strong><br>From the whole map down to single trains</td>
-    <td align="center"><strong>Online Content</strong><br>Thousands of free add-ons over verified HTTPS</td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="docs/readme/international-text.png" alt="OpenTTDPad rendering an Arabic right-to-left interface"></td>
-    <td width="50%" valign="middle"><strong>International text</strong><br>Every OpenTTD language, including right-to-left scripts.<br><br><sub>Screenshots: the release build on an iOS 27 iPad Pro 13-inch Simulator, playing OpenTTD's own title-screen game.</sub></td>
-  </tr>
-</table>
+Release notes: [0.2.1](docs/releases/v0.2.1.md) and [0.2.0](docs/releases/v0.2.0.md).
+Day-by-day evidence is in [docs/STATUS.md](docs/STATUS.md).
 
 ## Frequently asked questions
-
-### Installing
 
 <details>
 <summary><strong>Is there an App Store version?</strong></summary>
@@ -188,7 +98,7 @@ or build your own copy with PadMint. No jailbreak is needed.
 <summary><strong>It stopped opening after a week</strong></summary>
 
 Apps signed with a free Apple ID expire after seven days. Refresh it in your
-sideloading tool, or install the IPA again over the existing app; your saves and
+sideloading tool, or install the IPA again over the existing app. Your saves and
 settings are kept. A paid Apple Developer account signs for a year.
 
 </details>
@@ -207,18 +117,31 @@ iPad and iPad mini. iPhone is not supported.
 
 No. The free OpenGFX, OpenSFX and OpenMSX sets are built in, so a new game works
 offline straight away. If you own the original game you can add its data
-through OpenTTD's normal data folders; it is never bundled here.
+through OpenTTD's normal data folders. It is never bundled here.
 
 </details>
 
-### Playing
-
+<a id="controls"></a>
 <details>
-<summary><strong>How do I move around and zoom?</strong></summary>
+<summary><strong>How do the touch controls work?</strong></summary>
 
-Drag with two fingers to move the map and pinch to zoom. One finger taps,
-builds and moves windows, so an accidental brush never scrolls you away. See
-[Controls](#controls).
+| Gesture | Result |
+|---|---|
+| Tap | Select, activate or place |
+| Pinch | Zoom around the point between your fingers |
+| Two-finger drag | Move the map, from anywhere |
+| Drag with a construction tool | Build continuously |
+| Drag a window | Move the window |
+| Double-tap | Double-click |
+| Two-finger tap | Secondary action (right-click) |
+| Touch and hold | Precision loupe: move to aim, lift to tap |
+| Second finger while building, or **Cancel** | Stop the tool without a stray placement |
+
+One finger taps, builds and moves windows, so an accidental brush never scrolls
+you away. The **⋯** button under the toolbar's Help button opens saves and Files,
+Touch Controls (sensitivity, enlarged targets, left- or right-handed layout,
+haptics) and About. It steps aside when a game window docks in that corner. Small
+OpenTTD buttons get touch targets of at least 44 points without changing their look.
 
 </details>
 
@@ -227,7 +150,7 @@ builds and moves windows, so an accidental brush never scrolls you away. See
 
 Yes. Mouse, trackpad, scroll wheel and keyboard shortcuts behave as in desktop
 OpenTTD, and Apple Pencil works like a finger. These haven't been checked on
-hardware for this release yet; reports are welcome.
+hardware yet, and reports are welcome.
 
 </details>
 
@@ -235,8 +158,8 @@ hardware for this release yet; reports are welcome.
 <summary><strong>How do I get add-ons, scenarios and new vehicles?</strong></summary>
 
 Tap **Online Content** on the title screen to browse OpenTTD's free catalog of
-NewGRFs, AIs, scenarios and heightmaps. You can also import files with
-**⋯ → Import Save or Content**.
+NewGRFs, AIs, scenarios and heightmaps over verified HTTPS. You can also import
+files with **⋯ → Import Save or Content**.
 
 </details>
 
@@ -251,52 +174,22 @@ from an iPad hasn't been tested yet.
 <details>
 <summary><strong>Does it work with an external display?</strong></summary>
 
-The game window follows its scene to a connected display and adopts that
-screen's resolution, the same fix the other Pad ports use. It has not been
-checked with a physical monitor or Stage Manager yet.
+Yes. The game window follows its scene to a connected display and adopts that
+screen's resolution, the same fix the other Pad ports use. OpenTTDPad 0.2.1 was
+played on an iPad Pro connected to a 1280×720 TV. Stage Manager hasn't been
+checked yet.
 
 </details>
 
-### Saves and problems
-
 <details>
-<summary><strong>Where are my saves?</strong></summary>
+<summary><strong>Where are my saves, and can I move them to a computer?</strong></summary>
 
 In the Files app under **On My iPad → OpenTTDPad → OpenTTD → save**. **⋯ → Export
 All Saves** shares them all as one ZIP, and **⋯ → Import Save or Content** brings
-saves, scenarios and heightmaps in.
+saves, scenarios and heightmaps in. Saves are ordinary OpenTTD 15.3 files, so you
+can open exported saves in desktop OpenTTD 15.3 and import desktop saves the same way.
 
 </details>
-
-<details>
-<summary><strong>Can I move games between my iPad and computer?</strong></summary>
-
-Yes. Saves are ordinary OpenTTD 15.3 files. Export them and open them in desktop
-OpenTTD 15.3, or import desktop saves the same way.
-
-</details>
-
-<details>
-<summary><strong>The game crashed. What should I send?</strong></summary>
-
-Open Files → On My iPad → OpenTTDPad → OpenTTD and attach the newest
-`crash….json.log` and its `.png` to a
-[bug report](https://github.com/chrissotraidis/OpenTTDPad/issues/new/choose). The
-log records where the crash happened and why.
-
-</details>
-
-<details>
-<summary><strong>Something is wrong in the game itself. Where do I report it?</strong></summary>
-
-If it also happens in desktop OpenTTD, report it to
-[OpenTTD](https://github.com/OpenTTD/OpenTTD/issues). Anything iPad-specific,
-such as touch, layout, Files or crashes, belongs
-[here](https://github.com/chrissotraidis/OpenTTDPad/issues/new/choose).
-
-</details>
-
-### About the project
 
 <details>
 <summary><strong>Is this an official OpenTTD release?</strong></summary>
@@ -320,51 +213,45 @@ OpenTTD 15.3's. Every edit to an upstream file is listed in
 <summary><strong>Was AI used to make it?</strong></summary>
 
 Yes. OpenTTDPad uses substantial AI assistance for code, tests, documentation,
-debugging and maintenance. There is no audited percentage of AI-generated code;
-build, test and device-acceptance records state what has actually been checked.
+debugging and maintenance. There is no audited percentage of AI-generated code.
+Build, test and device-acceptance records state what has actually been checked.
 This describes OpenTTDPad's workflow, not the authorship of OpenTTD or its other
 upstream projects.
 
 </details>
 
-## Status
+## Report a problem
 
-| Area | State |
-|---|---|
-| Physical iPad | iPad Pro 12.9" (6th gen), iPadOS 27.2.1: games load and play by touch, music and saves work |
-| Simulator | iOS 27 iPad Pro, iPad and iPad mini: touch, construction, settings, export and lifecycle tests pass |
-| Engine | OpenTTD 15.3, gameplay and saves unchanged |
-| Content | OpenGFX 8.0, OpenSFX 1.0.3, OpenMSX 0.4.2, TimGM6mb MIDI |
-| Not yet checked on hardware | Pencil, trackpad, keyboard, external display, Bluetooth audio, multiplayer, long sessions |
+**After a crash,** open Files → On My iPad → OpenTTDPad → OpenTTD and attach the
+newest `crash….json.log` and its `.png` to a
+[bug report](https://github.com/chrissotraidis/OpenTTDPad/issues/new/choose). The
+log records where the crash happened and why. For other problems, include your
+iPad model, iPadOS version, what you did, what happened and a screenshot.
 
-Day-by-day evidence is in [docs/STATUS.md](docs/STATUS.md).
+If it also happens in desktop OpenTTD, report it to
+[OpenTTD](https://github.com/OpenTTD/OpenTTD/issues). Anything iPad-specific,
+such as touch, layout, Files or crashes, belongs
+[here](https://github.com/chrissotraidis/OpenTTDPad/issues/new/choose). Never
+attach signing material or credentials, and follow [SECURITY.md](SECURITY.md)
+for security-sensitive reports.
 
-## Contributing
+## Build and contribute
 
-The most useful help right now is reports from real iPads: model, iPadOS
-version, what you did, what happened, and a screenshot or crash log. Use the
-[issue forms](https://github.com/chrissotraidis/OpenTTDPad/issues/new/choose) or
-say hello on [Discord](https://discord.gg/xwHfUD2bxW).
+Development uses an Apple Silicon Mac with Xcode, CMake, Ninja, Git, curl and
+unzip. `./scripts/bootstrap-reference.sh` fetches the pinned sources and free
+content, and `./scripts/check-local.sh` runs the full set of checks on a Mac.
+For code, read [CONTRIBUTING.md](CONTRIBUTING.md).
 
-For code, read [CONTRIBUTING.md](CONTRIBUTING.md); `./scripts/check-local.sh` runs
-the full set of checks on a Mac.
+[Build instructions](docs/BUILDING.md) · [Architecture](docs/02-architecture.md) ·
+[Touch design](docs/03-touch-interaction.md) · [Patches](docs/PATCHES.md) ·
+[Releasing](docs/RELEASING.md) · [Planning documents](docs/README.md)
 
-<details>
-<summary><strong>Project map</strong></summary>
+## Community and support
 
-| Path | Purpose |
-|---|---|
-| `engine/` | Pinned OpenTTD 15.3 plus isolated iOS and touch changes |
-| `engine/src/os/ios/` | Scene delegate, on-screen controls, Files, haptics and settings |
-| `engine/src/touch/` | Platform-neutral gesture recognizer and touch targets |
-| `os/ios/` | App metadata and icon |
-| `patches/` | Patches to the pinned SDL sources |
-| `scripts/` | Bootstrap, build, package, test and release checks |
-| `tests/ios-ui/` | XCTest UI scenarios |
-| `docs/` | Architecture, touch design, status, [release notes](docs/releases/) and [releasing](docs/RELEASING.md) |
-| `padmint.json` | PadMint build recipe |
-
-</details>
+[Join the Discord](https://discord.gg/xwHfUD2bxW) for help and news. It is one
+community for OpenTTDPad and its sibling projects, such as KartPad, BlueWake and
+MeleePad. The most useful help right now is reports from real iPads, through
+the [issue forms](https://github.com/chrissotraidis/OpenTTDPad/issues/new/choose).
 
 ## License
 
@@ -373,6 +260,8 @@ OpenTTDPad and OpenTTD are free software under the
 keep their own compatible licenses, listed in
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Each release includes the
 complete corresponding source.
+
+## Legal
 
 OpenTTDPad is an independent community project. It is not an official OpenTTD
 release and is not affiliated with or endorsed by OpenTTD, Transport Tycoon
